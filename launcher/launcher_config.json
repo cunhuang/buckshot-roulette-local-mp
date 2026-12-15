@@ -1,0 +1,61 @@
+{
+  "game_exe": "C:\\Users\\40402\\Documents\\deepseek-harness\\琐事\\01_恶魔轮盘mod\\fish_buckshot\\mod\\work\\run\\Buckshot Roulette.exe",
+  "instances": [
+    {
+      "name": "A 房主",
+      "pck": "mod_a72.pck",
+      "appdata": "appdata_game_a",
+      "port": 12345,
+      "pos": [
+        40,
+        80
+      ],
+      "res": [
+        960,
+        540
+      ]
+    },
+    {
+      "name": "B 鱼",
+      "pck": "mod_b72.pck",
+      "appdata": "appdata_game_b",
+      "port": 23456,
+      "pos": [
+        1040,
+        80
+      ],
+      "res": [
+        960,
+        540
+      ]
+    },
+    {
+      "name": "C 玩家",
+      "pck": "mod_c72.pck",
+      "appdata": "appdata_game_c",
+      "port": 34567,
+      "pos": [
+        40,
+        660
+      ],
+      "res": [
+        960,
+        540
+      ]
+    },
+    {
+      "name": "D 玩家",
+      "pck": "mod_d72.pck",
+      "appdata": "appdata_game_d",
+      "port": 45678,
+      "pos": [
+        1040,
+        660
+      ],
+      "res": [
+        960,
+        540
+      ]
+    }
+  ]
+}
