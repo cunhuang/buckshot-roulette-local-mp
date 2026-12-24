@@ -70,7 +70,7 @@ python launcher.py --cli stop         # 全部关闭
 | A 房主 | mod_a72.pck | 12345 | appdata_game_a |
 | B 鱼/玩家 | mod_b72.pck | 23456 | appdata_game_b |
 | C 玩家 | mod_c72.pck | 34567 | appdata_game_c |
-| D 玩家 | mod_d72.pck | 45678 | appdata_game_d |
+| D 玩家 | mod_d72.pck | 34568 | appdata_game_d |
 
 ## 可选：AI 鱼陪玩
 
@@ -123,3 +123,9 @@ python launcher.py --cli stop         # 全部关闭
 
 本仓库中由作者编写的代码（开房器、桥、补丁脚本、文档）以 MIT 协议发布。
 游戏本体及游戏内资源不在此许可范围内，版权归其原作者所有。
+
+
+## 小窗与游戏设置
+- 开房器启动实例时优先沿用游戏自带设置：如果某个实例的 APPDATA 里还没有选项存档，会自动从已有实例复制一份（窗口化等设置随游戏走）。
+- 所有实例都用 `--windowed` + 小窗口分辨率 + 2×2 排布，不会全屏。
+- 注意：D 实例桥端口为 34568（45678 在部分 Windows 上被系统保留，绑定会失败）。
